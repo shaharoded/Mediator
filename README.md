@@ -8,6 +8,8 @@
 
 The **Mediator** is a Python-based implementation of Knowledge-Based Temporal Abstraction (KBTA) that converts time-stamped clinical data into interval-based symbolic abstractions for research and predictive modeling.
 
+Mediator supported the study **“Automated, Component-Level Assessment of a National Inpatient Diabetes Guideline: Adherence and Its Association with Hospitalization Complications Across Six Hospitals”** by Shahar Oded et al. (2026). The [medRxiv preprint](https://doi.org/10.64898/2026.09.26.26364069) describes its application to component-level guideline adherence assessment across six hospitals. See [Citation](#citation) below.
+
 **Key Features:**
 - ✅ **Hierarchical abstractions** — Raw Concepts → Events → States → Trends → Contexts → Patterns
 - ✅ **XSD schema validation** — Structural validation for all TAK definitions
@@ -547,6 +549,25 @@ For detailed information about TAK families, XML schema, validation rules, and e
 ---
 
 ## Citation
+
+If you use Mediator in research, please cite the study it supported:
+
+Oded, Shahar, et al. “Automated, Component-Level Assessment of a National Inpatient Diabetes Guideline: Adherence and Its Association with Hospitalization Complications Across Six Hospitals.” *medRxiv* (2026), 2026.09.26.26364069. Preprint. DOI: [10.64898/2026.09.26.26364069](https://doi.org/10.64898/2026.09.26.26364069).
+
+```bibtex
+@article{oded2026automated,
+  title={Automated, Component-Level Assessment of a National Inpatient Diabetes Guideline: Adherence and Its Association with Hospitalization Complications Across Six Hospitals},
+  author={Oded, Shahar and Shahar, Yuval and Shalom, Erez and Bashkin, Amir and Saiegh, Leonard and Cantrell, Dror and Wirsansky, Irit and Badarne, Muhamad and Barash, Irena and Cahn, Avivit and Hochberg, Irit},
+  journal={medRxiv},
+  year={2026},
+  pages={2026.09.26.26364069},
+  doi={10.64898/2026.09.26.26364069},
+  url={https://doi.org/10.64898/2026.09.26.26364069},
+  note={Preprint}
+}
+```
+
+Foundational KBTA references:
 
 ```bibtex
 @article{shahar1996knowledge,
