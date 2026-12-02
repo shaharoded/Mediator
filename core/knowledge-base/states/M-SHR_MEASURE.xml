@@ -13,7 +13,7 @@
                 <allowed-value max="0.6"/>
             </attribute>
         </rule>
-        <rule value="Very Low" operator="and">
+        <rule value="Low" operator="and">
             <attribute idx="0">
                 <allowed-value min="0.6" max="0.85"/>
             </attribute>
