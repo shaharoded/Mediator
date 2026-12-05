@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pattern name="STOP_SGLT2_ON_ADMISSION_PATTERN" concept-type="local-pattern">
     <categories>Admission</categories>
-    <description>Captures whether a prescribed SGLT2 inhibitor (high hypo/DKA risk) was withheld during admission. SGLT2 inhibitors should be held for the entire hospitalization, so ANY in-hospital administration is scored as non-adherence (asymptotically 0) and never administering is full adherence (1.0) - deliberately stricter than the 72h antidiabetic stop.</description>
+    <description>For admissions with clinician-documented home use, assess withholding throughout hospitalization of the protocol-defined group: SGLT2 inhibitors, repaglinide, glimepiride, glyburide, and glipizide. Full credit means no inpatient administration from the group was recorded. The interpretation assumes complete recording of administrations; the reason for withholding is unavailable.</description>
     <!-- Attributes must be 1D. Can reference all tak types for complex cases. -->
     <derived-from>
         <attribute name="ADMISSION_EVENT" tak="event" ref="A1"/>
